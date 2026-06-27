@@ -1,0 +1,6 @@
+{
+  "name": "Todo List",
+  "description": "A clean, intuitive card-based task tracking application with categories, assignees, and time tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
